@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme{
+  --color-primary: #9e2a2b;
+  --color-secondary: #780000;
+
+  --color-primary-txt: #212529;
+
+  --color-primary-bg: #212529 ;
+  --color-secondary-bg: #e5e5e5 ;
+
+  --color-muted: #252e37;
+  --color-muted-foreground: #7a8491;
+
+  --color-surface: #1a2329; 
+}
+
+@layer base{
+  body{
+    background-color: #2f2f2f;
+  }
+  button{
+    cursor: pointer;
+  }
+  html{
+    scroll-behavior: smooth;
+  }
+}
