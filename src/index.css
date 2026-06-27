@@ -1,23 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
 @import 'tailwindcss';
 
 @theme{
-  --color-primary: #9e2a2b;
-  --color-secondary: #780000;
+  --color-primary: #6FFFE9;
+  --color-secondary: #5BC0BE;
 
   --color-primary-txt: #212529;
 
-  --color-primary-bg: #212529 ;
-  --color-secondary-bg: #e5e5e5 ;
+  --color-primary-bg: #1C2541;
+  --color-secondary-bg: #3A506B;
 
   --color-muted: #252e37;
   --color-muted-foreground: #7a8491;
 
-  --color-surface: #1a2329; 
+  --color-surface: #1a2329;
+
+  --font-tittle:'Black Ops One';
 }
 
 @layer base{
   body{
-    background-color: #2f2f2f;
+    background-color: #0B132B;
+    color: white;
   }
   button{
     cursor: pointer;

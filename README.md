@@ -1,4 +1,4 @@
-# 🏋️‍♂️ AppGym - PWA para Personal Trainers y Alumnos
+# 🏋️‍♂️ Training Time - PWA para Personal Trainers y Alumnos
 
 ¡Bienvenido a **Training Time**! Una solución Web-App / Aplicación Web Progresiva (PWA) diseñada para centralizar y optimizar la gestión de entrenadores personales (*coaches*) y el seguimiento de sus alumnos. Este proyecto nace para resolver la informalidad de canales tradicionales como el desorden en WhatsApp, planillas de Excel aisladas o anotadores en papel.
 
